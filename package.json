@@ -1,0 +1,24 @@
+{
+  "name": "memory-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI + MCP server that lets Claude manage memories in the git repo, by text or voice.",
+  "scripts": {
+    "start": "tsx src/assistant.ts",
+    "import": "tsx src/import.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.162",
+    "simple-git": "^3.36.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
